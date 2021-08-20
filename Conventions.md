@@ -40,7 +40,7 @@
         - **test**: Adding missing tests or correcting existing tests
 5. `BREAKING CHANGE:<description>` 이외의 *꼬리말* 을 규정 할 수 있으며 다음과 비슷한 컨벤션을 따를 수 있다. **[git trailer format](https://git-scm.com/docs/git-interpret-trailers)**.
 
-### 그 외 프로젝트 진행하면서 참고한 자료
+### 참고 자료
 
 - [git-style-guide](https://github.com/ikaruce/git-style-guide) - 브랜치, 커밋, 메시지, PR merge 와 관련된 기본적인 가이드 제공
 - [git branch naming conventions](https://stackoverflow.com/questions/273695/what-are-some-examples-of-commonly-used-practices-for-naming-git-branches) - stackoverflow
