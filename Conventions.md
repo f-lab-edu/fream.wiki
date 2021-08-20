@@ -3,6 +3,13 @@
 
 ## Branch
 
+### 브랜칭 전략
+
+[Github-Flow](https://guides.github.com/introduction/flow/#:~:text=GitHub%20flow%20is%20a%20lightweight,where%20deployments%20are%20made%20regularly.) 를 사용한다.
+
+- `main` : 프로젝트의 주 브랜치로, 상시 배포할 수 있는 상태여야 한다.
+- 그 외 브랜치: main 브랜치에서 변경이 필요할 때, 다른 브랜치를 만들 수 있다. 브랜치 이름은 커밋들이 어떤 목적을 위해 만들어지는지 확인할 수 있어야 한다. 필요하다면 `/` 를 사용해서 브랜치들을 grouping 해도 좋다.
+
 ## Commit
 
 [Conventional Commits 1.0.0](https://www.conventionalcommits.org/ko/v1.0.0/) 내용을 따른다.
@@ -32,13 +39,6 @@
         - **style**: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)
         - **test**: Adding missing tests or correcting existing tests
 5. `BREAKING CHANGE:<description>` 이외의 *꼬리말* 을 규정 할 수 있으며 다음과 비슷한 컨벤션을 따를 수 있다. **[git trailer format](https://git-scm.com/docs/git-interpret-trailers)**.
-
-### 브랜칭 전략
-
-[Github-Flow](https://guides.github.com/introduction/flow/#:~:text=GitHub%20flow%20is%20a%20lightweight,where%20deployments%20are%20made%20regularly.) 를 사용한다.
-
-- `main` : 프로젝트의 주 브랜치로, 상시 배포할 수 있는 상태여야 한다.
-- 그 외 브랜치: main 브랜치에서 변경이 필요할 때, 다른 브랜치를 만들 수 있다. 브랜치 이름은 커밋들이 어떤 목적을 위해 만들어지는지 확인할 수 있어야 한다. 필요하다면 `/` 를 사용해서 브랜치들을 grouping 해도 좋다.
 
 ### 그 외 프로젝트 진행하면서 참고한 자료
 
