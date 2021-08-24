@@ -71,3 +71,6 @@ X.Y.Z-b.0
 
 [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) 를 따른다. 다른 설정은 그대로 사용하며, 인덴트만 **4 space**를 사용한다.
 
+[인텔리제이 code style xml](https://github.com/google/styleguide/blob/gh-pages/intellij-java-google-style.xml)
+
+
