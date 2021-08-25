@@ -71,6 +71,14 @@ X.Y.Z-b.0
 
 [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) 를 따른다. 다른 설정은 그대로 사용하며, 인덴트만 **4 space**를 사용한다.
 
+### IntelliJ Google Style 적용 방법
+
 [인텔리제이 code style xml](https://github.com/google/styleguide/blob/gh-pages/intellij-java-google-style.xml)
+                                                       
+1. IntelliJ > Preferences(MacOS 기준 `Command + ,`) > Editor > Code Style > Java 메뉴로 진입
+2. 상단의 Scheme 우측 메뉴(`Show Scheme Actions`) 클릭 
+3. `Import Scheme` 클릭
+4. `coding-style/intellij-java-google-style.xml` 파일을 열어 스키마 추가
+5. 스키마 적용 후 *Tab size* 와 *Indent* 를 4로 변경  
 
 
