@@ -52,7 +52,7 @@
 [Semantic Versioning](https://semver.org/lang/ko/) 을 따른다.
 
 ```
-X.Y.Z-b.0
+X.Y.Z-build.0
 | | | |--------- pre-release
 | | |----------- Patch Version
 | |------------- Minor Version
@@ -65,7 +65,7 @@ X.Y.Z-b.0
     - 커밋 중 `feat`  타입이 포함된 경우
 - 기존 버전과 호환되면서 버그를 수정한 것이라면 `PATCH` 버전을 올린다.
     - 커밋 중 `feat` 타입이 포함되지 않은 경우
-- 배포전 버전을 표기할 목적으로 pre-release를 사용한다. `build` 의 약자 `b` 에 숫자를 붙인다.
+- 배포전 버전을 표기할 목적으로 pre-release를 사용한다.
 
 ## linting
 
