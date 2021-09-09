@@ -31,6 +31,6 @@
 
 ## DB 설계
 
-~~Wiki - DB 설계~~ (준비 중)
+![fream-erd](https://user-images.githubusercontent.com/18232901/132707156-f6307357-4d20-435e-8a5e-12b640a30ce5.png)
 
 
