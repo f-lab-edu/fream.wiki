@@ -30,7 +30,6 @@
 - 거래 상태 및 배송 서비스 
 
 ## DB 설계
-
-![fream-erd](https://user-images.githubusercontent.com/18232901/132707156-f6307357-4d20-435e-8a5e-12b640a30ce5.png)
+![fream-erd](https://user-images.githubusercontent.com/12470341/140634143-bd58c95d-b0e8-4257-8df6-cc604d54cead.png)
 
 
