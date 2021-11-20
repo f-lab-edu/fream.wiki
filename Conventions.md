@@ -8,7 +8,10 @@
 [Github-Flow](https://guides.github.com/introduction/flow/#:~:text=GitHub%20flow%20is%20a%20lightweight,where%20deployments%20are%20made%20regularly.) 를 사용한다.
 
 - `main` : 프로젝트의 주 브랜치로, 상시 배포할 수 있는 상태여야 한다.
-- 그 외 브랜치: main 브랜치에서 변경이 필요할 때, 다른 브랜치를 만들 수 있다. 브랜치 이름은 커밋들이 어떤 목적을 위해 만들어지는지 확인할 수 있어야 한다. 필요하다면 `/` 를 사용해서 브랜치들을 grouping 해도 좋다.
+- 그 외 브랜치
+    - 연관된 이슈가 있을 때: <issue_number>-<descriptive_name> - [참고 링크](https://deepsource.io/blog/git-branch-naming-conventions/)
+        - `<descriptive_name>` 은 하이픈('-')으로 연결되고, 이슈를 짧게 표현할 수 있는 단어여야 한다. 단어 사이에 하이픈은 최대 두 개까지 사용할 수 있다.
+    - 없는 경우: <descriptive_name> (적용되는 규칙은 위와 같다)
 
 ## Commit
 
