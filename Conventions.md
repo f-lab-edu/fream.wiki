@@ -9,9 +9,11 @@
 
 - `main` : 프로젝트의 주 브랜치로, 상시 배포할 수 있는 상태여야 한다.
 - 그 외 브랜치
-    - 연관된 이슈가 있을 때: <issue_number>-<descriptive_name> - [참고 링크](https://deepsource.io/blog/git-branch-naming-conventions/)
+    - 연관된 이슈가 있을 때: `<issue_number>`-`descriptive_name` - [참고 링크](https://deepsource.io/blog/git-branch-naming-conventions/)
+        - `<issue_number>` 는 작업과 직접적으로 연관된 레포지토리 내 이슈의 번호를 적는다.
         - `<descriptive_name>` 은 하이픈('-')으로 연결되고, 이슈를 짧게 표현할 수 있는 단어여야 한다. 단어 사이에 하이픈은 최대 두 개까지 사용할 수 있다.
-    - 없는 경우: <descriptive_name> (적용되는 규칙은 위와 같다)
+        - 예시: `15-implement-user-service`
+    - 이슈가 없는 경우: <descriptive_name> (적용되는 규칙은 위와 같다)
 
 ## Commit
 
