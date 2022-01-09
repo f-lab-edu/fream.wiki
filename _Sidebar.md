@@ -1,6 +1,6 @@
-- Home
+- [Home](https://github.com/f-lab-edu/fream/wiki)
+- [Conventions](https://github.com/f-lab-edu/fream/wiki/Conventions)
 - 1차 프로젝트
-  - 1. Conventions
-  - 2. Use cases
-  - 3. 프로토타이핑 & 기능 정의
-  - 4. Architectures
+  - [1. Use cases](https://github.com/f-lab-edu/fream/wiki/Use-cases)
+  - [2. 프로토타이핑 & 기능 정의](https://github.com/f-lab-edu/fream/wiki/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9D%B4%ED%95%91-&-%EA%B8%B0%EB%8A%A5-%EC%A0%95%EC%9D%98)
+  - [3. Architectures]()
