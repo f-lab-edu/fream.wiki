@@ -43,6 +43,7 @@
         - **refactor**: A code change that neither fixes a bug nor adds a feature
         - **style**: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)
         - **test**: Adding missing tests or correcting existing tests
+        - **chore**: Changes to the build process or auxiliary tools and libraries such as documentation generation. 
 5. `BREAKING CHANGE:<description>` 이외의 *꼬리말* 을 규정 할 수 있으며 다음과 비슷한 컨벤션을 따를 수 있다. **[git trailer format](https://git-scm.com/docs/git-interpret-trailers)**.
 
 ### 참고 자료
