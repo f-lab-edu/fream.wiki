@@ -1,7 +1,5 @@
 - [Home](https://github.com/f-lab-edu/fream/wiki)
-- [Conventions](https://github.com/f-lab-edu/fream/wiki/Conventions)
-- [1차 프로젝트](https://github.com/f-lab-edu/fream/wiki/1%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
   - [1. Use cases](https://github.com/f-lab-edu/fream/wiki/%5B1%EC%B0%A8%5D-1.-Use-cases)
   - [2. 프로토타이핑 & 기능 정의](https://github.com/f-lab-edu/fream/wiki/%5B1%EC%B0%A8%5D-2.-%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9D%B4%ED%95%91-&-%EA%B8%B0%EB%8A%A5-%EC%A0%95%EC%9D%98)
   - [3. Posts](https://github.com/f-lab-edu/fream/wiki/3.-Posts)
-- [2차 프로젝트](https://github.com/f-lab-edu/fream/wiki/2%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
+- [Conventions](https://github.com/f-lab-edu/fream/wiki/Conventions)
